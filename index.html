@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>TaskFlow</h1>
+    <p class="subtitle">Gestion simple des tâches et habitudes</p>
+
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Ajouter une tâche..." />
+      <button id="addBtn">Ajouter</button>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <div class="stats">
+      <span id="totalCount">Total : 0</span>
+      <span id="doneCount">Terminées : 0</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
